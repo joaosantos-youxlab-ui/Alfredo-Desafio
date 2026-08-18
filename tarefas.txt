@@ -1,6 +1,5 @@
-Estudar programação
-Estudar git
+Estudar Git
+Fazer exercicio de programaçao
 Estudar Python
 Fazer atividade da escola
-Revisar conteudo 
-
+Revisar conteudo
